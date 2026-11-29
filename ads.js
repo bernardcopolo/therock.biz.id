@@ -7,7 +7,7 @@
  */
 
 // 1. URL DIRECT LINK IKLAN:
-const DIRECT_LINK_URL = "https://tutaniaunfastrothermuck.com/mgr849ab8bff4b41c19d5414fa08b19e19f733acf7806?q={QUERY}";
+const DIRECT_LINK_URL = "https://tutaniaunfastrothermuck.com/GArUFaceb5a82849658d9b8b097064054eedf701ed378?q={QUERY}";
 
 // 2. KONFIGURASI PERILAKU:
 const CONFIG = {
